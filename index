@@ -1,21 +1,10 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>index.html</title>
-<link href="style.css" rel="stylesheet" type="text/css">
-</head>
-
-<body>
-	<h1>Nidhi's Website</h1>
-	 <img src="https://static.vecteezy.com/system/resources/previews/050/277/118/non_2x/purple-stargazer-lilies-in-full-bloom-free-png.png"width="200">
-</body>
-	<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Flexbox Horizontal Navbar</title>
+  <title>Nidhi's Website</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
   <style>
     /* Reset default browser spacing */
     * {
@@ -26,7 +15,8 @@
 
     body {
       font-family: Arial, sans-serif;
-      background-color: lightgoldenrodyellow;
+      background-color: white;
+      color: #5c2b47;
     }
 
     /* Main Navbar Container */
@@ -34,13 +24,14 @@
       display: flex;
       justify-content: space-between; /* Pushes brand left, links right */
       align-items: center;            /* Vertically centers items */
-      background-color: mediumpurple;
+      background-color: #FFADDD;
       padding: 15px 30px;
+      box-shadow: 0 2px 6px rgba(255, 173, 221, 0.4);
     }
 
     /* Logo / Brand Name */
     .navbar-brand {
-      color: lightgoldenrodyellow;
+      color: white;
       font-size: 1.5rem;
       font-weight: bold;
       text-decoration: none;
@@ -55,7 +46,7 @@
 
     /* Individual Links */
     .navbar-links a {
-      color: lightgoldenrodyellow;
+      color: white;
       text-decoration: none;
       font-size: 1rem;
       font-weight: bold;
@@ -66,13 +57,42 @@
 
     /* Hover Effect (Inverts the colors) */
     .navbar-links a:hover {
-      background-color: lightgoldenrodyellow;
-      color: mediumpurple;
+      background-color: white;
+      color: #FFADDD;
+    }
+
+    /* Center Section for Title & Flower */
+    .hero-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-top: 60px;
+      padding: 30px;
+    }
+
+    .main-title {
+      font-size: 2.8rem;
+      color: #FFADDD;
+      border-bottom: 4px solid #FFCAE9;
+      padding-bottom: 8px;
+      margin-bottom: 25px;
+    }
+
+    .flower-img {
+      width: 220px;
+      height: auto;
+      background-color: #FFCAE9;
+      padding: 15px;
+      border-radius: 50%;
+      box-shadow: 0 6px 15px rgba(255, 173, 221, 0.35);
     }
   </style>
 </head>
 <body>
 
+  <!-- Top Navigation Bar -->
   <nav class="navbar">
     <a href="#" class="navbar-brand">MyWebsite</a>
     
@@ -85,10 +105,14 @@
     </ul>
   </nav>
 
-</html>
+  <!-- Centered Title and Pink Flower -->
+  <div class="hero-section">
+    <h1 class="main-title">Nidhi's Website</h1>
+    <img 
+      class="flower-img" 
+      src="https://static.vecteezy.com/system/resources/previews/024/558/866/non_2x/pink-cherry-blossom-flower-isolated-on-transparent-background-free-png.png" 
+      alt="Pretty Pink Flower">
+  </div>
 
-</body>
-</html>
-	
 </body>
 </html>

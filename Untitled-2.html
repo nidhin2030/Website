@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nidhi's Website</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #4a2535;
+    }
+
+    /* Top Navigation Bar */
+    ul.navbar {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #e75480; /* Rose Pink */
+      box-shadow: 0 2px 6px rgba(231, 84, 128, 0.25);
+    }
+
+    ul.navbar li {
+      float: left;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    ul.navbar li a:hover {
+      background-color: #c93b66; /* Deeper Rose on Hover */
+    }
+
+    /* Main Content & Titles */
+    main {
+      text-align: center;
+      padding: 25px 15px 40px 15px;
+    }
+
+    .page-title {
+      color: #d6336c;
+      font-size: 2.3rem;
+      margin: 0 0 8px 0;
+      display: inline-block;
+      border-bottom: 4px solid #ff85a2; /* Soft Pink Underline */
+      padding-bottom: 4px;
+    }
+
+    .subtitle {
+      color: #e75480;
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 6px 0 18px 0;
+    }
+
+    /* App Container */
+    .app-frame-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .app-card {
+      display: inline-block;
+      background-color: #fff0f5; /* Light Blush Pink */
+      border: 3px solid #ff85a2;
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 8px 20px rgba(255, 133, 162, 0.25);
+    }
+
+    .app-card iframe {
+      display: block;
+      border: 0px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <ul class="navbar">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#news">News</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+
+  <main>
+    <h1 class="page-title">Nidhi's Website</h1>
+    <h2 class="subtitle">Nidhi's Project</h2>
+
+    <div class="app-frame-wrapper">
+      <div class="app-card">
+        <iframe 
+          width="392" 
+          height="620" 
+          src="https://studio.code.org/projects/applab/N6N166zI-F6zF-2N99-IE2b-F8j2zNFzFNb1/embed?nosource" 
+          title="Nidhi's App Lab Project">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

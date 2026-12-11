@@ -22,8 +22,8 @@
     /* Main Navbar Container */
     .navbar {
       display: flex;
-      justify-content: space-between; /* Pushes brand left, links right */
-      align-items: center;            /* Vertically centers items */
+      justify-content: space-between;
+      align-items: center;
       background-color: #FFADDD;
       padding: 15px 30px;
       box-shadow: 0 2px 6px rgba(255, 173, 221, 0.4);
@@ -41,7 +41,7 @@
     .navbar-links {
       display: flex;
       list-style: none;
-      gap: 20px; /* Space between links */
+      gap: 20px;
     }
 
     /* Individual Links */
@@ -55,13 +55,13 @@
       transition: background-color 0.3s, color 0.3s;
     }
 
-    /* Hover Effect (Inverts the colors) */
+    /* Hover Effect */
     .navbar-links a:hover {
       background-color: white;
       color: #FFADDD;
     }
 
-    /* Center Section for Title & Flower */
+    /* Center Section for Title & Flower Box */
     .hero-section {
       display: flex;
       flex-direction: column;
@@ -77,16 +77,27 @@
       color: #FFADDD;
       border-bottom: 4px solid #FFCAE9;
       padding-bottom: 8px;
-      margin-bottom: 25px;
+      margin-bottom: 30px;
     }
 
-    .flower-img {
-      width: 220px;
-      height: auto;
+    /* Pretty Pink Box for the Flower */
+    .flower-box {
+      width: 240px;
+      height: 240px;
       background-color: #FFCAE9;
-      padding: 15px;
-      border-radius: 50%;
-      box-shadow: 0 6px 15px rgba(255, 173, 221, 0.35);
+      padding: 20px;
+      border-radius: 20px;
+      border: 3px solid #FFADDD;
+      box-shadow: 0 6px 15px rgba(255, 173, 221, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .flower-box img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
     }
   </style>
 </head>
@@ -105,13 +116,15 @@
     </ul>
   </nav>
 
-  <!-- Centered Title and Pink Flower -->
+  <!-- Centered Title and Flower Inside Pink Box -->
   <div class="hero-section">
     <h1 class="main-title">Nidhi's Website</h1>
-    <img 
-      class="flower-img" 
-      src="https://static.vecteezy.com/system/resources/previews/024/558/866/non_2x/pink-cherry-blossom-flower-isolated-on-transparent-background-free-png.png" 
-      alt="Pretty Pink Flower">
+    
+    <div class="flower-box">
+      <img 
+        src="https://static.vecteezy.com/system/resources/thumbnails/047/241/305/small/pink-lily-flower-isolated-on-transparent-background-free-png.png" 
+        alt="Pink Lily Flower">
+    </div>
   </div>
 
 </body>
